@@ -46,4 +46,4 @@ Testé avec Stash **0.32.1** en français et en anglais. Le navigateur doit pren
 
 ## Licence
 
-Ce dépôt ne précise actuellement aucune licence.
+Hide Donate est distribué sous [licence MIT](../LICENSE). © 2026 NewLouwa.

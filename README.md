@@ -46,4 +46,4 @@ Tested with Stash **0.32.1** in English and French. The browser must support CSS
 
 ## License
 
-This repository does not currently specify a license.
+Hide Donate is released under the [MIT License](LICENSE). Copyright © 2026 NewLouwa.

@@ -1,6 +1,6 @@
 # Hide Donate
 
-[Français](fr/README.md) · [Download ZIP](StashHideDonate-1.0.0.zip) · [Report an issue](https://github.com/NewLouwa/StashHideDonate/issues)
+[Français](fr/README.md) · [Download ZIP](StashHideDonate-1.0.1.zip) · [Report an issue](https://github.com/NewLouwa/StashHideDonate/issues)
 
 Hide **Donate** in the Stash navigation bar on desktop and mobile. The other controls and donation links elsewhere remain available.
 
@@ -32,7 +32,7 @@ Save the source, install **Hide Donate** and refresh. The plugin uses one CSS ru
 
 Use **Installed Plugins** to update or remove a copy installed from the catalog. Refresh after each change.
 
-For a manual install, [download the ZIP](StashHideDonate-1.0.0.zip) and extract it into a folder named `StashHideDonate` inside your Stash plugins directory. The YAML and CSS files should be directly inside that folder. Reload plugins and refresh the page.
+For a manual install, [download the ZIP](StashHideDonate-1.0.1.zip) and extract it into a folder named `StashHideDonate` inside your Stash plugins directory. The YAML and CSS files should be directly inside that folder. Reload plugins and refresh the page.
 
 Keep one copy. If switching to the shared catalog, first uninstall the dedicated-source copy or move the manual folder outside the plugins directory and reload plugins.
 

@@ -1,6 +1,6 @@
 # Hide Donate
 
-[English](../README.md) · [Télécharger le ZIP](../StashHideDonate-1.0.0.zip) · [Signaler un problème](https://github.com/NewLouwa/StashHideDonate/issues)
+[English](../README.md) · [Télécharger le ZIP](../StashHideDonate-1.0.1.zip) · [Signaler un problème](https://github.com/NewLouwa/StashHideDonate/issues)
 
 Masquez **Faire un don** dans la barre de navigation de Stash sur ordinateur et mobile. Les autres commandes et les liens de don ailleurs dans l’interface restent accessibles.
 
@@ -32,7 +32,7 @@ Enregistrez la source, installez **Hide Donate** et actualisez la page. Une seul
 
 Pour mettre à jour ou désinstaller une copie issue du catalogue, ouvrez **Plugins installés**. Actualisez la page après chaque changement.
 
-Pour une installation manuelle, [téléchargez le ZIP](../StashHideDonate-1.0.0.zip) et extrayez-le dans un dossier nommé `StashHideDonate` à l’intérieur du répertoire des plugins de Stash. Les fichiers YAML et CSS doivent se trouver directement dans ce dossier. Rechargez les plugins et actualisez la page.
+Pour une installation manuelle, [téléchargez le ZIP](../StashHideDonate-1.0.1.zip) et extrayez-le dans un dossier nommé `StashHideDonate` à l’intérieur du répertoire des plugins de Stash. Les fichiers YAML et CSS doivent se trouver directement dans ce dossier. Rechargez les plugins et actualisez la page.
 
 Gardez une seule copie. Avant de passer au catalogue commun, désinstallez la copie issue de la source dédiée ou déplacez le dossier manuel hors du répertoire des plugins, puis rechargez les plugins.
 

@@ -2,27 +2,27 @@
 
 [Français](fr/README.md)
 
-This CSS-only plugin hides the Donate link in the desktop and mobile Stash navigation bar for all users. It leaves donation links elsewhere alone. No settings or background tasks.
+Hide the Donate button in the Stash navigation bar on desktop and mobile. Other links stay visible. This plugin uses CSS only and needs no configuration.
 
-## Install
+| Before | After |
+| --- | --- |
+| ![New, Donate, statistics, settings and help](docs/clean-en-US-before.png) | ![New, statistics, settings and help](docs/clean-en-US-after.png) |
 
-1. Open **Settings → Plugins → Available Plugins** and add a source named **Hide Donate** with local path `hide-donate`.
-2. Paste this URL and save the source.
+## Install and update
+
+1. Open **Settings → Plugins → Available Plugins**. If **NewLouwa** is already listed, skip to step 3.
+2. Add **NewLouwa** with local path `newlouwa` and save this source URL.
 
 ```text
-https://raw.githubusercontent.com/NewLouwa/StashHideDonate/main/index.yml
+https://newlouwa.github.io/Stash-Plugins/index.yml
 ```
 
-3. Install **Hide Donate** and refresh the page.
+3. Install **Hide Donate** and refresh the page. Use **Installed Plugins** for updates or removal.
 
-Use only one installation. If you already copied the plugin manually, move that folder outside the plugins directory and reload plugins before installing from the source.
+Already using the dedicated source or a manual copy? Keep that installation or remove it before installing from the shared source. Use only one copy.
 
-### Manual installation
+## Manual installation
 
-Copy the inner `StashHideDonate` folder containing the YAML and CSS files into your Stash plugins directory. Reload plugins in Settings → Plugins, then refresh the page.
+Extract [the ZIP](StashHideDonate-1.0.0.zip) into a new `StashHideDonate` folder inside the plugins directory. Reload plugins and refresh the page. To restore Donate, disable Hide Donate and refresh.
 
-Designed for Stash 0.32.1 and browsers supporting CSS `:has()`. The selector checks both the Open Collective URL and the button classes. If Stash changes them, the link may reappear.
-
-## Undo
-
-Disable Hide Donate and refresh. To uninstall, remove its folder, reload plugins and refresh.
+Tested on Stash 0.32.1. Requires CSS `:has()`. Changes to the donation URL or button classes may make the link reappear.

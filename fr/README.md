@@ -2,27 +2,27 @@
 
 [English](../README.md)
 
-Ce plugin CSS masque le lien « Faire un don » dans la barre de navigation de Stash sur ordinateur et mobile pour tous les utilisateurs. Les liens de don ailleurs restent visibles. Aucun réglage ni tâche en arrière-plan.
+Masque le bouton « Faire un don » dans la barre de navigation de Stash sur ordinateur et mobile. Les autres liens restent visibles. Le plugin utilise uniquement du CSS et ne demande aucun réglage.
 
-## Installation
+| Avant | Après |
+| --- | --- |
+| ![Nouveau, Faire un don, statistiques, paramètres et aide](../docs/clean-fr-FR-before.png) | ![Nouveau, statistiques, paramètres et aide](../docs/clean-fr-FR-after.png) |
 
-1. Dans **Paramètres → Plugins → Plugins disponibles**, ajoutez une source nommée **Hide Donate** avec le chemin local `hide-donate`.
-2. Collez cette URL et enregistrez la source.
+## Installation et mises à jour
+
+1. Ouvrez **Paramètres → Plugins → Plugins disponibles**. Si **NewLouwa** figure déjà dans la liste, passez à l’étape 3.
+2. Ajoutez **NewLouwa** avec le chemin local `newlouwa`, puis enregistrez cette URL de source.
 
 ```text
-https://raw.githubusercontent.com/NewLouwa/StashHideDonate/main/index.yml
+https://newlouwa.github.io/Stash-Plugins/index.yml
 ```
 
-3. Installez **Hide Donate** puis actualisez la page.
+3. Installez **Hide Donate** et actualisez la page. Pour les mises à jour ou la désinstallation, ouvrez **Plugins installés**.
 
-Évitez les doublons. Si le plugin est déjà installé manuellement, déplacez son dossier hors du répertoire des plugins et rechargez les plugins avant de passer à la source.
+Vous utilisez déjà la source dédiée ou une copie manuelle ? Conservez cette installation ou retirez-la avant de passer à la source commune pour éviter les doublons.
 
-### Installation manuelle
+## Installation manuelle
 
-Copiez le sous-dossier `StashHideDonate` contenant les fichiers YAML et CSS dans le dossier des plugins de Stash. Rechargez les plugins dans Paramètres → Plugins, puis actualisez la page.
+Extrayez [le ZIP](../StashHideDonate-1.0.0.zip) dans un nouveau sous-dossier `StashHideDonate` du répertoire des plugins. Rechargez les plugins et actualisez la page. Pour rétablir le bouton, désactivez Hide Donate et actualisez la page.
 
-Conçu pour Stash 0.32.1 et les navigateurs compatibles avec `:has()`. Le sélecteur vérifie à la fois l’adresse Open Collective et les classes du bouton. Si Stash les modifie, le lien peut réapparaître.
-
-## Rétablir le bouton
-
-Désactivez Hide Donate et actualisez la page. Pour désinstaller le plugin, retirez son dossier, rechargez les plugins et actualisez la page.
+Testé sur Stash 0.32.1. Le navigateur doit prendre en charge `:has()`. Le lien peut réapparaître si Stash modifie son adresse ou les classes du bouton.

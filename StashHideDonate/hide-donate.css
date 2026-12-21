@@ -1,0 +1,4 @@
+/* Hide the entire link so it cannot receive keyboard focus. */
+.navbar a.nav-utility[href="https://opencollective.com/stashapp"]:has(> .minimal.donate) {
+  display: none !important;
+}

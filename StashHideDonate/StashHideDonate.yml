@@ -1,0 +1,7 @@
+name: Hide Donate
+description: Hide the Stash donation link in the navigation bar.
+version: 1.0.0
+url: https://github.com/NewLouwa/StashHideDonate
+ui:
+  css:
+    - hide-donate.css
